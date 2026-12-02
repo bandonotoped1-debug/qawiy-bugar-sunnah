@@ -156,7 +156,7 @@
     app.innerHTML = `
       <section class="wrap landing-hero">
         <div>
-          <span class="pill acc">Program 12–16 pekan · Muslim & Muslimah</span>
+          <span class="pill acc">Program 30 hari · Muslim & Muslimah</span>
           <h1>${esc(S.hero_title || "Badan kuat, ibadah makin semangat.").replace(/kuat/i, "<em>kuat</em>")}</h1>
           <p class="lead">${esc(S.hero_sub || "")}</p>
           <div class="row wrap-it mt24">
@@ -362,7 +362,7 @@
       <div class="center" style="padding:50px 0 26px">
         <span class="pill acc">Bayar sekali, akses langsung dibuka setelah verifikasi</span>
         <h1 class="display mt16" style="font-size:clamp(32px,5.5vw,56px)">Mulai perjalanan sehatmu</h1>
-        <p class="muted-d" style="max-width:620px;margin:10px auto 0">Program 12–16 pekan, satu fase nyambung ke fase berikutnya. Semua paket berisi materi yang sama-sama berlandaskan Al-Qur'an, Sunnah, dan ilmu gizi & olahraga.</p>
+        <p class="muted-d" style="max-width:620px;margin:10px auto 0">Program 30 hari, satu jalur yang jelas — satu pekan nyambung ke pekan berikutnya. Semua paket berisi materi yang sama-sama berlandaskan Al-Qur'an, Sunnah, dan ilmu gizi & olahraga.</p>
       </div>
       ${cur ? `<div class="card" style="margin-bottom:20px"><span class="label muted">Langganan kamu</span><h3 class="mt8" style="margin-bottom:4px">${esc(cur.plan_name)} · aktif sejak ${fmtDate(cur.activated_at)}</h3><a class="btn sm mt8" href="#/dashboard">Buka Dashboard →</a></div>` : ""}
       ${pending ? `<div class="notice" style="margin-bottom:20px">Pembayaran paket <b>${esc(pending.plan_name)}</b> sedang menunggu verifikasi admin. <a href="#/bayar/${esc(pending.plan)}">Lihat instruksi</a></div>` : ""}
@@ -378,12 +378,12 @@
         </div>`).join("")}
       </div>
 
-      <div class="section grid g2" style="align-items:start"><div><div class="section-head"><h2>Alur 12 pekan</h2></div><p class="muted-d">Setiap fase membangun kebiasaan untuk fase berikutnya — pelan, terukur, dan istiqamah.</p></div>
-        <div class="timeline">${[["Pekan 1", "Adaptasi", "Atur pola makan sepertiga perut, mulai jalan kaki harian & latihan ringan."], ["Pekan 2–4", "Rutinitas", "Latihan menempel waktu sholat, checklist sunnah jadi kebiasaan."], ["Pekan 5–8", "Progresif", "Beban & langkah naik bertahap. Perut mulai mengecil."], ["Pekan 9–12", "Pemantapan", "Hasil terlihat; transisi ke pola pemeliharaan agar tidak naik lagi."]]
+      <div class="section grid g2" style="align-items:start"><div><div class="section-head"><h2>Alur 30 hari</h2></div><p class="muted-d">Satu jalur, empat pekan — setiap pekan membangun kebiasaan untuk pekan berikutnya, pelan, terukur, dan istiqamah.</p></div>
+        <div class="timeline">${[["Pekan 1 · Hari 1–7", "Adaptasi", "Atur pola makan sesuai targetmu, mulai jalan kaki harian & latihan ringan."], ["Pekan 2 · Hari 8–14", "Rutinitas", "Latihan menempel waktu sholat, checklist sunnah jadi kebiasaan."], ["Pekan 3 · Hari 15–21", "Progresif", "Beban & langkah naik bertahap. Hasil mulai terasa."], ["Pekan 4 · Hari 22–30", "Pemantapan", "Hasil terlihat; transisi ke pola pemeliharaan agar bertahan jangka panjang."]]
           .map(([a, b, c]) => `<div class="tl"><div class="dotc"><i></i><s></s></div><div class="phase"><span class="label">${a}</span><h4>${b}</h4><p class="muted" style="margin:0;font-size:14.5px">${c}</p></div></div>`).join("")}</div></div>
 
       <div class="section"><div class="section-head"><h2>Isi program</h2></div>
-        <div class="grid g3">${[["🎬", "Kelas video bertahap", "Peta program jalur Turun Berat atau Bugar & Kuat, plus Ramadan Mode & pecah plateau."], ["🕌", "Rutinitas harian", "Video sesuai waktu Ba'da Subuh, Dhuha, Ba'da Ashar, Ba'da Isya — dipisah ikhwan & akhwat."], ["🎙️", "Motivasi trainer", "Pengingat niat & strategi konsisten dari trainer setiap pekan."], ["✅", "Checklist sunnah", "Pantau sholat Subuh, langkah, porsi makan, puasa sunnah, dan jam tidur."], ["🧮", "Kalkulator kalori", "Hitung angkamu sendiri, bukan angka orang lain."], ["📚", "Artikel bersumber", "Dalil lengkap dengan nomor hadits + jurnal ilmiah, WHO, dan Kemenkes."]]
+        <div class="grid g3">${[["🎬", "Kelas video bertahap", "Peta program 30 hari menuju sehat & bugar — satu jalur, plus Ramadan Mode & pecah plateau."], ["🕌", "Rutinitas harian", "Video sesuai waktu Ba'da Subuh, Dhuha, Ba'da Ashar, Ba'da Isya — dipisah ikhwan & akhwat."], ["🎙️", "Motivasi trainer", "Pengingat niat & strategi konsisten dari trainer setiap pekan."], ["✅", "Checklist sunnah", "Pantau sholat Subuh, langkah, porsi makan, puasa sunnah, dan jam tidur."], ["🧮", "Kalkulator kalori", "Hitung angkamu sendiri, bukan angka orang lain."], ["📚", "Artikel bersumber", "Dalil lengkap dengan nomor hadits + jurnal ilmiah, WHO, dan Kemenkes."]]
           .map(([i, t, d]) => `<div class="card"><div style="font-size:26px">${i}</div><h3 style="margin:8px 0 4px;font-size:18px">${t}</h3><p class="muted" style="margin:0;font-size:14.5px">${d}</p></div>`).join("")}</div></div>
 
       <div class="section faq"><div class="section-head"><h2>FAQ</h2></div>
@@ -518,15 +518,14 @@
   ];
   const dayStr = (d) => new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
 
-  function myTrack() { const q = (state.me && state.me.quiz) || quiz(); return (q && q.result && q.result.track) || "turun"; }
   function orderModules(mods) {
-    const t = myTrack(); const order = { start: 0, [t]: 1, [t === "turun" ? "kuat" : "turun"]: 3, ekstra: 2 };
-    return mods.slice().sort((a, b) => (order[a.track] ?? 4) - (order[b.track] ?? 4) || a.sort - b.sort);
+    const order = { start: 0, inti: 1, ekstra: 2 };
+    return mods.slice().sort((a, b) => (order[a.track] ?? 3) - (order[b.track] ?? 3) || a.sort - b.sort);
   }
 
   function mapHTML(mods, lessons, counts, done) {
     const byTrack = (t) => mods.filter((m) => m.track === t).sort((a, b) => a.sort - b.sort);
-    const start = byTrack("start"), turun = byTrack("turun"), kuat = byTrack("kuat"), ekstra = byTrack("ekstra");
+    const start = byTrack("start"), inti = byTrack("inti"), ekstra = byTrack("ekstra");
     const stat = (m) => {
       const total = counts ? counts[m.id] || 0 : lessons.filter((l) => l.module_id === m.id).length;
       const ls = lessons.filter((l) => l.module_id === m.id); const d = ls.filter((l) => done.has(l.id)).length;
@@ -544,17 +543,11 @@
       const mark = s.locked ? "🔒" : s.total && s.d === s.total ? "✓" : i + 1;
       return `<div class="step${s.total && s.d === s.total ? " done" : ""}"><span class="dot">${mark}</span>${card(m, cls, s)}</div>`;
     };
-    const trunk = start.map((m, i) => step(m, i === 0 ? "dark" : "", i)).join("");
-    const colA = turun.map((m, i) => step(m, i === 0 ? "dark" : "", i)).join("");
-    const colB = kuat.map((m, i) => step(m, i === 0 ? "dark" : "", i)).join("");
+    const main = [...start, ...inti];
+    const trunk = main.map((m, i) => step(m, i === 0 ? "dark" : "", i)).join("");
     const extra = ekstra.map((m, i) => { const s = stat(m); return card(m, i === 0 ? "hot" : "gold", s); }).join("");
     return `<div class="journey">
-      <div class="jcol">${trunk}</div>
-      ${turun.length || kuat.length ? `<div class="jsplit"><span>bercabang jadi dua jalur</span></div>
-      <div class="jfork">
-        <div class="jcol"><span class="jlabel">Jalur A — Turun Berat</span>${colA}</div>
-        <div class="jcol"><span class="jlabel">Jalur B — Bugar & Kuat</span>${colB}</div>
-      </div>` : ""}
+      <div class="jcol">${main.length ? `<span class="jlabel">30 hari menuju sehat & bugar</span>` : ""}${trunk}</div>
       ${ekstra.length ? `<div class="jextra"><span class="jlabel">Program tambahan</span><div class="jextra-grid">${extra}</div></div>` : ""}
     </div>`;
   }
@@ -637,7 +630,7 @@
           return `<a class="card cmod" href="${ls.length ? "#/modul/" + m.id : "#/langganan"}"><span class="label muted">${esc(m.tag || "Materi")}</span><h3>${esc(m.title)}</h3><p class="muted">${esc(m.subtitle || "")}</p>
             <div class="bar"><i style="width:${tot ? Math.round((d / tot) * 100) : 0}%"></i></div><div class="row" style="font-size:13px"><span>${d}/${tot} lesson</span><span class="spacer"></span>${ls.length ? "Buka →" : "🔒 Aktifkan langganan"}</div></a>`; }).join("")}</div></div>` : ""}
 
-      <div class="panel section"><div class="section-head"><h2>Perjalanan program</h2><span class="label" style="color:var(--gold)">Jalurmu: ${myTrack() === "turun" ? "Turun Berat" : "Bugar & Kuat"} · centang otomatis tersimpan</span></div>
+      <div class="panel section"><div class="section-head"><h2>Perjalanan program</h2><span class="label" style="color:var(--gold)">30 hari menuju sehat & bugar · centang otomatis tersimpan</span></div>
         ${mapHTML(mods, lessons, counts, done)}
       </div>
 

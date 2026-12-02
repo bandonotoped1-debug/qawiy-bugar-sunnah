@@ -213,7 +213,7 @@
   }
 
   /* ---------------------------- KELAS ---------------------------- */
-  const TRACKS = { start: "Mulai (baris tengah)", turun: "Jalur A — Turun Berat (baris atas)", kuat: "Jalur B — Bugar & Kuat (baris bawah)", ekstra: "Ekstra (Ramadan, Stuck, dll.)" };
+  const TRACKS = { start: "Awal (perkenalan)", inti: "Inti program (30 hari)", ekstra: "Ekstra (Ramadan, Stuck, dll.)" };
   async function paneClasses() {
     const [mods0, lessons0] = await Promise.all([A.list("modules"), A.list("lessons")]);
     const mods = mods0.filter((m) => !m.coach_id), lessons = lessons0.filter((l) => !l.coach_id);
@@ -239,7 +239,7 @@
       <div class="grid g2" style="gap:10px"><label class="field"><span>Label kotak (mis. WEEK 1)</span><input name="tag" value="${esc(row.tag || "")}"></label><label class="field"><span>Judul</span><input name="title" required value="${esc(row.title || "")}"></label></div>
       <label class="field"><span>Subjudul</span><input name="subtitle" value="${esc(row.subtitle || "")}"></label>
       <div class="grid g2" style="gap:10px"><label class="field"><span>Posisi di peta</span><select name="track">${Object.entries(TRACKS).map(([k, t]) => `<option value="${k}" ${row.track === k ? "selected" : ""}>${t}</option>`).join("")}</select></label>
-        <label class="field"><span>Urutan (kiri → kanan)</span><input name="sort" type="number" value="${row.sort || 1}"></label></div>
+        <label class="field"><span>Urutan (atas → bawah)</span><input name="sort" type="number" value="${row.sort || 1}"></label></div>
       <label class="check"><input type="checkbox" name="published" ${row.published !== false ? "checked" : ""}> Tayang</label>
       <div class="row mt16"><button type="button" class="btn ghost" data-close>Batal</button><span class="spacer"></span><button class="btn acc">Simpan</button></div></form>`,
     (m, close) => ($("#mf", m).onsubmit = async (e) => { e.preventDefault(); const f = e.target;

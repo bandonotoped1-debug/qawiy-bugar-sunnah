@@ -8,7 +8,7 @@ window.QOWIY_SEED = (function () {
     brand: "QOWIY",
     tagline: "Aplikasi Kebugaran Muslim — sehat untuk ibadah, kuat untuk umat.",
     hero_title: "Badan kuat, ibadah makin semangat.",
-    hero_sub: "Program kebugaran 12–16 minggu untuk Muslim & Muslimah: latihan yang mengikuti waktu sholat, pola makan sepertiga perut, dan kebiasaan sunnah harian — dipandu trainer, dibuktikan sains.",
+    hero_sub: "Program kebugaran 30 hari menuju sehat & bugar untuk Muslim & Muslimah: satu jalur yang jelas — latihan mengikuti waktu sholat, pola makan sepertiga perut, dan kebiasaan sunnah harian — dipandu trainer, dibuktikan sains.",
     whatsapp: "6281234567890",
     community_link: "",
     payment_link: "",
@@ -28,7 +28,7 @@ window.QOWIY_SEED = (function () {
       {
         id: "mandiri", name: "Program Mandiri", price: 99000, strike: 150000, period: "sekali bayar", badge: "",
         desc: "Semua kelas video + rutinitas harian, belajar sesuai ritme sendiri.",
-        features: ["Semua kelas video program 12–16 minggu", "Video rutinitas harian (Ba'da Subuh s.d. Ba'da Isya)", "Checklist sunnah harian & kalkulator kalori", "Artikel kesehatan bersumber dalil & jurnal", "Akses selamanya"]
+        features: ["Semua kelas video program 30 hari", "Video rutinitas harian (Ba'da Subuh s.d. Ba'da Isya)", "Checklist sunnah harian & kalkulator kalori", "Artikel kesehatan bersumber dalil & jurnal", "Akses selamanya"]
       },
       {
         id: "jamaah", name: "Mandiri + Halaqah", price: 180000, strike: 250000, period: "sekali bayar", badge: "PALING LARIS",
@@ -48,17 +48,11 @@ window.QOWIY_SEED = (function () {
     { key: "m-fondasi", title: "Fondasi Sunnah", subtitle: "Adab makan, minum & tidur", track: "start", sort: 2, tag: "FONDASI" },
     { key: "m-pola", title: "Pola Latihan", subtitle: "Jadwal mengikuti waktu sholat", track: "start", sort: 3, tag: "POLA LATIHAN" },
 
-    { key: "m-turun", title: "Turun Berat", subtitle: "Atur pola makan defisit", track: "turun", sort: 1, tag: "JALUR A" },
-    { key: "m-turun-1", title: "Week 1", subtitle: "Adaptasi", track: "turun", sort: 2, tag: "WEEK 1" },
-    { key: "m-turun-2", title: "Week 2–4", subtitle: "Rutinitas", track: "turun", sort: 3, tag: "WEEK 2–4" },
-    { key: "m-turun-3", title: "Week 5–8", subtitle: "Progresif", track: "turun", sort: 4, tag: "WEEK 5–8" },
-    { key: "m-turun-4", title: "Week 9–12", subtitle: "Pemantapan", track: "turun", sort: 5, tag: "WEEK 9–12" },
-
-    { key: "m-kuat", title: "Bugar & Kuat", subtitle: "Bina otot & stamina", track: "kuat", sort: 1, tag: "JALUR B" },
-    { key: "m-kuat-1", title: "Week 1", subtitle: "Adaptasi", track: "kuat", sort: 2, tag: "WEEK 1" },
-    { key: "m-kuat-2", title: "Week 2–4", subtitle: "Rutinitas", track: "kuat", sort: 3, tag: "WEEK 2–4" },
-    { key: "m-kuat-3", title: "Week 5–8", subtitle: "Progresif", track: "kuat", sort: 4, tag: "WEEK 5–8" },
-    { key: "m-kuat-4", title: "Week 9–12", subtitle: "Pemantapan", track: "kuat", sort: 5, tag: "WEEK 9–12" },
+    { key: "m-pola-makan", title: "Atur Pola Makan", subtitle: "Kalori & gizi sesuai targetmu", track: "inti", sort: 1, tag: "ATUR MAKAN" },
+    { key: "m-pekan-1", title: "Pekan 1", subtitle: "Adaptasi", track: "inti", sort: 2, tag: "HARI 1–7" },
+    { key: "m-pekan-2", title: "Pekan 2", subtitle: "Rutinitas", track: "inti", sort: 3, tag: "HARI 8–14" },
+    { key: "m-pekan-3", title: "Pekan 3", subtitle: "Progresif", track: "inti", sort: 4, tag: "HARI 15–21" },
+    { key: "m-pekan-4", title: "Pekan 4", subtitle: "Pemantapan", track: "inti", sort: 5, tag: "HARI 22–30" },
 
     { key: "m-ramadan", title: "Ramadan Mode", subtitle: "Latihan & makan saat puasa", track: "ekstra", sort: 1, tag: "RAMADAN" },
     { key: "m-stuck", title: "Stuck?", subtitle: "Pecah plateau", track: "ekstra", sort: 2, tag: "STUCK?" }
@@ -69,7 +63,7 @@ window.QOWIY_SEED = (function () {
 
   const lessons = [
     L("l-start-1", "m-start", 1, "Selamat datang: niat & cara kerja program",
-      "Cara memakai aplikasi, memilih jalur (Turun Berat atau Bugar & Kuat), dan meluruskan niat: menjaga amanah tubuh agar kuat beribadah.",
+      "Cara memakai aplikasi dan gambaran perjalanan 30 hari menuju sehat & bugar, serta meluruskan niat: menjaga amanah tubuh agar kuat beribadah.",
       "“Mukmin yang kuat lebih baik dan lebih dicintai Allah daripada mukmin yang lemah, dan pada keduanya ada kebaikan.” (HR. Muslim no. 2664)", { is_free: true }),
     L("l-fon-1", "m-fondasi", 1, "Sepertiga perut: porsi makan ala sunnah",
       "Praktik membagi piring dan berhenti sebelum kenyang, dipadukan dengan konsep Isi Piringku dari Kemenkes.",
@@ -85,17 +79,11 @@ window.QOWIY_SEED = (function () {
     L("l-pola-3", "m-pola", 3, "Pola 3x/pekan", "Full body 3 sesi (mis. Ahad–Selasa–Kamis) — paling ramah pemula."),
     L("l-pola-4", "m-pola", 4, "Pola 2x/pekan", "Minimal efektif untuk yang sangat sibuk, ditambah jalan kaki harian."),
 
-    L("l-turun-0", "m-turun", 1, "Atur pola makan defisit", "Menghitung target kalori dengan kalkulator, defisit wajar ±15–20%, dan memilih menu halal-thayyib yang mengenyangkan."),
-    L("l-turun-1", "m-turun-1", 1, "Adaptasi: pekan pertama", "Mulai jalan kaki harian, 2–3 sesi latihan ringan, dan biasakan berhenti makan sebelum kenyang."),
-    L("l-turun-2", "m-turun-2", 1, "Rutinitas: membangun konsistensi", "Menambah volume latihan bertahap dan mengunci jadwal di sekitar waktu sholat."),
-    L("l-turun-3", "m-turun-3", 1, "Progresif: naikkan beban & langkah", "Progressive overload, target langkah harian, dan evaluasi lingkar perut."),
-    L("l-turun-4", "m-turun-4", 1, "Pemantapan: menjaga hasil", "Transisi ke pola makan pemeliharaan agar berat tidak naik lagi."),
-
-    L("l-kuat-0", "m-kuat", 1, "Atur pola makan untuk otot", "Surplus ringan ±5–10%, protein ±1,6 g/kg berat badan, dan waktu makan yang nyaman."),
-    L("l-kuat-1", "m-kuat-1", 1, "Adaptasi: teknik dasar", "Belajar gerakan dasar: squat, push-up, hinge, row — dengan teknik aman."),
-    L("l-kuat-2", "m-kuat-2", 1, "Rutinitas: volume bertahap", "Menambah set dan repetisi setiap pekan secara terukur."),
-    L("l-kuat-3", "m-kuat-3", 1, "Progresif: kekuatan & stamina", "Variasi beban, latihan kondisi, dan pemulihan."),
-    L("l-kuat-4", "m-kuat-4", 1, "Pemantapan: program jangka panjang", "Menyusun program mandiri setelah 12 pekan."),
+    L("l-pola-makan-1", "m-pola-makan", 1, "Atur pola makan sesuai targetmu", "Pakai hasil kalkulator: defisit ±550 kkal bila ingin turun berat, surplus ringan ±5–10% bila ingin bina otot, atau pemeliharaan bila ingin menjaga stamina — protein ±1,6–1,8 g/kg berat badan, menu halal-thayyib yang mengenyangkan."),
+    L("l-pekan-1", "m-pekan-1", 1, "Adaptasi: pekan pertama", "Mulai jalan kaki harian, 2–3 sesi latihan ringan (gerakan dasar: squat, push-up, hinge, row dengan teknik aman), dan biasakan berhenti makan sebelum kenyang."),
+    L("l-pekan-2", "m-pekan-2", 1, "Rutinitas: membangun konsistensi", "Menambah volume & repetisi latihan secara bertahap, mengunci jadwal di sekitar waktu sholat, dan checklist sunnah jadi kebiasaan."),
+    L("l-pekan-3", "m-pekan-3", 1, "Progresif: naikkan beban & langkah", "Progressive overload, variasi beban, target langkah harian, dan evaluasi hasil (lingkar perut atau kekuatan/stamina sesuai tujuanmu)."),
+    L("l-pekan-4", "m-pekan-4", 1, "Pemantapan: menjaga hasil", "Hasil mulai terlihat; transisi ke pola makan pemeliharaan dan menyusun kebiasaan mandiri agar hasil 30 hari ini bertahan jangka panjang."),
 
     L("l-ram-1", "m-ramadan", 1, "Latihan saat Ramadan", "Pilihan waktu latihan (menjelang berbuka atau setelah Tarawih), intensitas, dan hidrasi antara Maghrib–Subuh.",
       "Nabi ﷺ berbuka dengan ruthab, jika tidak ada dengan tamr, jika tidak ada dengan beberapa teguk air. (HR. Abu Dawud no. 2356)"),
@@ -192,7 +180,7 @@ Pelajarannya: manfaat puasa untuk berat badan bisa bertahan bila pola makan sede
 Nabi ﷺ berbuka dengan beberapa butir kurma segar, atau kurma kering, atau beberapa teguk air, lalu sholat — tidak langsung makan besar. Sahur pun dianjurkan karena mengandung keberkahan.
 
 ## Puasa Senin–Kamis
-Rasulullah ﷺ menyukai amalnya diperlihatkan kepada Allah dalam keadaan berpuasa pada hari Senin dan Kamis. Bagi peserta jalur Turun Berat, dua hari ini bisa menjadi jangkar ibadah sekaligus kendali porsi.
+Rasulullah ﷺ menyukai amalnya diperlihatkan kepada Allah dalam keadaan berpuasa pada hari Senin dan Kamis. Bagi yang ingin turun berat badan, dua hari ini bisa menjadi jangkar ibadah sekaligus kendali porsi.
 
 ## Kapan waktu terbaik berolahraga saat puasa?
 Untuk orang sehat tanpa kondisi medis khusus, panduan klinis Aspetar (pusat kedokteran olahraga di Qatar) menyarankan waktu latihan terbaik selama puasa adalah: 2 jam setelah berbuka, setelah sholat Isya/Tarawih, atau setelah sahur/Tahajud — hindari latihan berat menjelang berbuka saat cairan tubuh paling rendah. Modul Ramadan Mode di QOWIY mengikuti jadwal ini.
